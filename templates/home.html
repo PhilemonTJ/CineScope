@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="p-4 p-md-5 mb-4 text-white rounded bg-dark">
+  <div class="col-md-8 px-0">
+    <h1 class="display-5 fw-bold">CineScope</h1>
+    <p class="lead my-3">Discover trending <strong>Movies</strong> and <strong>TV Shows</strong>. Browse curated lists and track what visitors love most with a built‑in analytics dashboard.</p>
+    <p class="lead mb-0">
+      <a href="{{ url_for('movies') }}" class="btn btn-primary me-2">Explore Movies</a>
+      <a href="{{ url_for('tv') }}" class="btn btn-outline-light">Explore TV Shows</a>
+    </p>
+  </div>
+</div>
+
+<div class="row g-4">
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Movies</h5>
+        <p class="card-text">Hand-picked blockbusters and critically acclaimed films. Each card links to a trailer.</p>
+        <a href="{{ url_for('movies') }}" class="btn btn-primary">Browse Movies</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">TV Shows</h5>
+        <p class="card-text">Binge-worthy series across genres. See trailers and quick summaries.</p>
+        <a href="{{ url_for('tv') }}" class="btn btn-primary">Browse TV Shows</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

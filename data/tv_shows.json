@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tv1",
+    "title": "Breaking Bad",
+    "genre": "Crime, Drama",
+    "desc": "A chemistry teacher turns to making meth to secure his family's future.",
+    "poster": "https://i.ebayimg.com/images/g/PpcAAOSw2qdi1CWb/s-l400.jpg",
+    "trailer": "https://www.youtube.com/watch?v=HhesaQXLuRY"
+  },
+  {
+    "id": "tv2",
+    "title": "Stranger Things",
+    "genre": "Sci-Fi, Horror",
+    "desc": "Mysteries unfold in a small town after a boy vanishes.",
+    "poster": "https://cdna.artstation.com/p/assets/images/images/056/266/798/large/drawinghookstudio-stranger-things.jpg?1668827299",
+    "trailer": "https://www.youtube.com/watch?v=b9EkMc79ZSU"
+  },
+  {
+    "id": "tv3",
+    "title": "The Office",
+    "genre": "Comedy, Mockumentary",
+    "desc": "Everyday work life at a paper company gets hilariously awkward.",
+    "poster": "https://image.tmdb.org/t/p/original/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+    "trailer": "https://www.youtube.com/watch?v=tNcDHWpselE"
+  },
+  {
+    "id": "tv4",
+    "title": "Game of Thrones",
+    "genre": "Fantasy, Drama",
+    "desc": "Noble families vie for control of the Iron Throne.",
+    "poster": "https://m.media-amazon.com/images/S/pv-target-images/40559b82ade761037bd5177f32eafb2a7dfc8b8161536b96a910d0703b3c522c.jpg",
+    "trailer": "https://www.youtube.com/watch?v=KPLWWIOCOOQ"
+  },
+  {
+    "id": "tv5",
+    "title": "The Mandalorian",
+    "genre": "Sci-Fi, Adventure",
+    "desc": "A lone bounty hunter in the outer reaches of the galaxy.",
+    "poster": "https://m.media-amazon.com/images/I/518cyoMPU8L._UF894,1000_QL80_.jpg",
+    "trailer": "https://www.youtube.com/watch?v=aOC8E8z_ifw"
+  }
+]

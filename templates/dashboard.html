@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-4">Analytics Dashboard</h2>
+<div class="row g-4">
+  <div class="col-12">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Summary</h5>
+        <div class="row text-center">
+          <div class="col-md-3"><div class="display-6">{{ total_visits }}</div><div class="text-muted">Total Visits</div></div>
+          <div class="col-md-3"><div class="display-6">{{ (bounce_rate*100)|round(1) }}%</div><div class="text-muted">Bounce Rate</div></div>
+          <div class="col-md-3"><div class="display-6">{{ avg_session_minutes }}</div><div class="text-muted">Avg Session (min)</div></div>
+          <div class="col-md-3"><div class="display-6">{{ movies_views + tv_views }}</div><div class="text-muted">Content Page Views</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Movies vs TV Shows – Page Views</h5>
+        <canvas id="mvTvChart" height="120"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Top Clicked Items</h5>
+        <div class="table-responsive">
+          <table class="table table-striped align-middle">
+            <thead><tr><th>#</th><th>Title</th><th>Type</th><th>Clicks</th></tr></thead>
+            <tbody>
+              {% for row in top_clicked %}
+              <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ row['title'] }}</td>
+                <td class="text-uppercase">{{ row['item_type'] }}</td>
+                <td>{{ row['clicks'] }}</td>
+              </tr>
+              {% else %}
+              <tr><td colspan="4" class="text-muted">No clicks yet.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">Page Views by Path</h5>
+        <div class="table-responsive">
+          <table class="table table-sm">
+            <thead><tr><th>Path</th><th>Views</th></tr></thead>
+            <tbody>
+              {% for row in per_page %}
+              <tr><td>{{ row['path'] }}</td><td>{{ row['views'] }}</td></tr>
+              {% else %}
+              <tr><td colspan="2" class="text-muted">No data yet.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  // Movies vs TV chart
+  const ctx = document.getElementById('mvTvChart').getContext('2d');
+  const chart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Movies', 'TV Shows'],
+      datasets: [{
+        label: 'Page Views',
+        data: [{{ movies_views | default(0, true) }}, {{ tv_views | default(0, true) }}]
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: false },
+        title: { display: false }
+      }
+    }
+  });
+</script>
+{% endblock %}

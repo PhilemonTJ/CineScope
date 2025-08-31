@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-4">TV Shows</h2>
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+  {% for t in items %}
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <img src="{{ t.poster }}" class="card-img-top" alt="{{ t.title }} poster">
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">{{ t.title }}</h5>
+        <p class="text-muted mb-1">{{ t.genre }}</p>
+        <p class="card-text flex-grow-1">{{ t.desc }}</p>
+        <a target="_blank" rel="noopener" href="{{ t.trailer }}" class="btn btn-outline-primary mt-auto"
+           onclick="trackClick('tv','{{ t.id }}','{{ t.title }}')">
+           Watch Trailer
+        </a>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

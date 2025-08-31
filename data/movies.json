@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mov1",
+    "title": "Inception",
+    "genre": "Sci-Fi, Thriller",
+    "desc": "A thief enters dreams to steal secrets and plant ideas.",
+    "poster": "https://m.media-amazon.com/images/I/71DwIcSgFcS._SY879_.jpg",
+    "trailer": "https://www.youtube.com/watch?v=YoHD9XEInc0"
+  },
+  {
+    "id": "mov2",
+    "title": "Interstellar",
+    "genre": "Sci-Fi, Adventure",
+    "desc": "Explorers travel through a wormhole in space to save humanity.",
+    "poster": "https://wallpapercave.com/wp/wp11717741.jpg",
+    "trailer": "https://www.youtube.com/watch?v=zSWdZVtXT7E"
+  },
+  {
+    "id": "mov3",
+    "title": "The Dark Knight",
+    "genre": "Action, Crime",
+    "desc": "Batman faces the Joker in a gritty crime thriller.",
+    "poster": "https://m.media-amazon.com/images/I/516S0cb06HS.jpg",
+    "trailer": "https://www.youtube.com/watch?v=EXeTwQWrcwY"
+  },
+  {
+    "id": "mov4",
+    "title": "Parasite",
+    "genre": "Drama, Thriller",
+    "desc": "A poor family infiltrates a wealthy household with unforeseen consequences.",
+    "poster": "https://image.tmdb.org/t/p/original/9PSifrJfKl8sy9tBOd5Vcg0jbN6.jpg",
+    "trailer": "https://www.youtube.com/watch?v=SEUXfv87Wpk"
+  },
+  {
+    "id": "mov5",
+    "title": "Avengers: Endgame",
+    "genre": "Action, Superhero",
+    "desc": "The Avengers assemble for a final stand against Thanos.",
+    "poster": "https://m.media-amazon.com/images/I/81ExhpBEbHL._AC_SL1500_.jpg",
+    "trailer": "https://www.youtube.com/watch?v=TcMBFSGVi1c"
+  }
+]
